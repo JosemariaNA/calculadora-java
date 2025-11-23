@@ -11,6 +11,6 @@ public class Main {
         v.setResizable(false);
         v.setLocationRelativeTo(null);
         
-        System.out.println("Ejecutando");
+        System.out.println("Ejecutando...");
     }
 }
